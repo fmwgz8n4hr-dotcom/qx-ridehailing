@@ -1,0 +1,99 @@
+# ==========================================================
+# 网约车 / 顺风车 五平台直连规则集
+# Quantumult X filter 资源格式
+#
+# 平台: 滴滴 / 曹操出行 / 哈啰 / 如祺出行 / 阳光车主
+# 采集: 2026-12-03  官网抓取 + DoH 实测 + 社区规则库交叉核对
+# 策略: direct（国内服务，不走代理）
+#
+# 需要走节点时，把文件里的 direct 批量替换成你的策略组名即可
+# ==========================================================
+
+
+# ================= 一、滴滴出行 / 滴滴车主 =================
+# 车主端主域名是 apptaxi.com.cn，乘客端 didichuxing.com
+host-suffix, apptaxi.com.cn, direct
+host-suffix, xiaojukeji.com, direct
+host-suffix, didichuxing.com, direct
+host-suffix, didialift.com, direct
+host-suffix, didiapp.net.cn, direct
+host-suffix, didiqiche.com, direct
+host-suffix, didistatic.com, direct
+host-suffix, diditaxi.com, direct
+host-suffix, diditaxi.com.cn, direct
+host-suffix, didiwuxian.com, direct
+host-suffix, didiopenapi.com, direct
+host-suffix, didi.cn, direct
+host-suffix, didi.xin, direct
+host-suffix, didi-food.com, direct
+host-suffix, didiglobal.com, direct
+host-suffix, didimobility.com, direct
+host-suffix, didiyun.com, direct
+host-suffix, didiyun.org, direct
+host-suffix, didiyunapi.com, direct
+host-suffix, udache.com, direct
+host-suffix, cxyule.com, direct
+host-suffix, juyanwenjuan.com, direct
+host-suffix, xiaojuchefu.cn, direct
+
+
+# ================= 二、曹操出行 / 曹操车主 =================
+# 曹操是吉利旗下，geelytravel.com 是它的出行平台域
+host-suffix, caocaokeji.cn, direct
+host-suffix, caocaokeji.net, direct
+host-suffix, caocao.com.cn, direct
+host-suffix, caocaotrip.com, direct
+host-suffix, caocaotrip.cn, direct
+host-suffix, caocaotrip.cc, direct
+host-suffix, caocaojourney.cc, direct
+host-suffix, caocaoglobal.com, direct
+host-suffix, caocaotravel.cc, direct
+host-suffix, 51caocao.cn, direct
+host-suffix, 51caocao.net, direct
+host-suffix, vipcaocao.cn, direct
+host-suffix, vipcaocao.com, direct
+host-suffix, caocaobusiness.cc, direct
+host-suffix, caocaocustomer.cc, direct
+host-suffix, caocaomarketing.cc, direct
+host-suffix, caocaomedia.cc, direct
+host-suffix, caocaoproduct.cc, direct
+host-suffix, caocaopromotion.cc, direct
+host-suffix, caocaoservice.cc, direct
+host-suffix, geelytravel.com, direct
+
+
+# ================= 三、哈啰 / 哈啰车主 =================
+# 哈啰车主包名 com.hellobike.majia，与顺风车共用主域
+host-suffix, hellobike.com, direct
+host-suffix, hello-inc.com, direct
+host-suffix, helloglobal.com, direct
+
+
+# ================= 四、如祺出行 / 如祺车主 =================
+host-suffix, ruqimobility.com, direct
+host-suffix, ruqimobility.ai, direct
+host-suffix, ruqi.cn, direct
+host-suffix, ruqi.com, direct
+
+
+# ================= 五、阳光出行 / 阳光车主 =================
+# App 主域是 jryghq.com（driver.jryghq.com 为车主端）
+# sunlightmobility.com 是品牌官网与 H5
+host-suffix, jryghq.com, direct
+host-suffix, sunlightmobility.com, direct
+host-suffix, sunlightmobility.com.cn, direct
+
+
+# ================= 附：五家共用的第三方 SDK =================
+# 若主规则库已覆盖，可整段删掉
+host-suffix, amap.com, direct
+host-suffix, restapi.amap.com, direct
+host-suffix, lbs.amap.com, direct
+host-suffix, autonaavi.amap.com, direct
+host-suffix, apis.map.qq.com, direct
+host-suffix, map.qq.com, direct
+host-suffix, jpush.cn, direct
+host-suffix, jiguang.cn, direct
+host-suffix, umeng.com, direct
+host-suffix, res.wx.qq.com, direct
+host-suffix, beian.miit.gov.cn, direct
