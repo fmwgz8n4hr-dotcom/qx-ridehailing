@@ -97,3 +97,13 @@ host-suffix, jiguang.cn, direct
 host-suffix, umeng.com, direct
 host-suffix, res.wx.qq.com, direct
 host-suffix, beian.miit.gov.cn, direct
+
+
+# ================= iOS 定位服务（司机端 App 依赖） =================
+# iOS 的 WiFi/基站定位依赖 Apple 定位服务器。
+# 若这些域名走了代理节点，定位会变慢或失败，司机端会报「获取网络/位置异常」。
+# 注意：AppleAll.list 只覆盖了少量边缘节点，核心定位域名不在其中，故此处补齐。
+host-suffix, gs-loc.apple.com, direct
+host-suffix, gs-loc-cn.apple.com, direct
+host-suffix, ls.apple.com, direct
+host-suffix, ls.apple.cn, direct
